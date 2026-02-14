@@ -1,0 +1,16 @@
+id_etudiant,nom_etudiant,matiere,note,absence,note_max
+1, ali ,Mathématiques,18,2,20
+2,ALI,Informatique,22,0,20
+3,Ali ,Anglais,-3,1,20
+4,sara,Mathématiques,15,,20
+5,SARA ,Informatique,17,0,20
+6,  Omar,Anglais,abc,3,20
+7,omar ,Mathématiques,12,1,20
+8,Lina,Informatique,19,0,20
+9,lina ,Anglais,21,0,20
+10,Youssef,Mathématiques,,2,20
+11,youssef ,Informatique,14,1,20
+12,Amine,Anglais,9,4,20
+13, amine ,Mathématiques,25,0,20
+14,Nada,Informatique,16,0,20
+15,nada ,Anglais,13,1,20
